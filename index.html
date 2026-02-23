@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>XP Gaming Thumbnails</title>
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#0e0e12;
+  color:white;
+}
+
+header{
+  background:#111827;
+  padding:20px;
+  text-align:center;
+  font-size:28px;
+  font-weight:bold;
+  letter-spacing:2px;
+}
+
+.container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  padding:40px;
+}
+
+.card{
+  background:#1f2937;
+  border-radius:12px;
+  overflow:hidden;
+  transition:0.3s;
+  box-shadow:0 0 15px rgba(0,255,255,0.2);
+}
+
+.card:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 25px rgba(0,255,255,0.5);
+}
+
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:15px;
+  text-align:center;
+}
+
+.price{
+  color:#00ffff;
+  font-size:20px;
+  margin:10px 0;
+}
+
+button{
+  padding:10px 20px;
+  border:none;
+  background:#00ffff;
+  color:black;
+  font-weight:bold;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:white;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#111827;
+  margin-top:30px;
+}
+</style>
+</head>
+<body>
+
+<header>🔥 XP GAMING THUMBNAILS 🔥</header>
+
+<div class="container">
+
+<div class="card">
+  <img src="https://via.placeholder.com/400x200">
+  <div class="card-content">
+    <h3>BGMI Thumbnail Pack</h3>
+    <div class="price">₹49</div>
+    <button>Buy Now</button>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://via.placeholder.com/400x200">
+  <div class="card-content">
+    <h3>Free Fire Thumbnail Pack</h3>
+    <div class="price">₹49</div>
+    <button>Buy Now</button>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://via.placeholder.com/400x200">
+  <div class="card-content">
+    <h3>Valorant Thumbnail Pack</h3>
+    <div class="price">₹49</div>
+    <button>Buy Now</button>
+  </div>
+</div>
+
+</div>
+
+<footer>
+© 2026 XP Gaming Store | All Rights Reserved
+</footer>
+
+</body>
+</html>
